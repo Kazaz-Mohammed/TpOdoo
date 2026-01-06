@@ -1,0 +1,48 @@
+# Fichiers sensibles Odoo
+odoo_pg_pass
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Docker
+.env
+*.log
+
+# Odoo data
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+flutter_app/.pub-cache/
+flutter_app/.pub/
+flutter_app/build/
+flutter_app/.idea/
+flutter_app/*.iml
+
+# Secrets et configs sensibles
+config/odoo.conf
+secrets/
+
+# Volumes Docker (optionnel - décommentez si vous ne voulez pas les versionner)
+# odoo-web-data/
+# odoo-db-data/
+
